@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DefectConclusion",
+  "description": "N14 defect-tracer 产出的缺陷结论包，交接给 N15 fix-engineer。",
+  "type": "object",
+  "required": [
+    "defect_id", "trace_id", "from_agent", "to_agent", "root_cause",
+    "root_cause_type", "confidence", "evidence_refs", "needs_human_review"
+  ],
+  "properties": {
+    "defect_id": { "type": "string", "pattern": "^DF-\\d{4}$" },
+    "trace_id": { "type": "string" },
+    "from_agent": { "const": "defect-tracer" },
+    "to_agent": { "const": "fix-engineer" },
+    "title": { "type": "string", "maxLength": 200 },
+    "summary": { "type": "string" },
+    "root_cause": { "type": "string", "minLength": 10 },
+    "root_cause_type": {
+      "enum": ["NPE", "TYPE_CONTRACT_DRIFT", "CONNECTION_LEAK", "RACE_CONDITION",
+               "CONFIG_CHANGE", "MEMORY_LEAK", "OTHERS"]
+    },
+    "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+    "evidence_refs": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^(stack-trace|repo|log|test):" },
+      "minItems": 1
+    },
+    "affected_modules": { "type": "array", "items": { "type": "string" } },
+    "impact_analysis": {
+      "type": "object",
+      "properties": {
+        "severity": { "enum": ["P0", "P1", "P2", "P3"] },
+        "scope": { "type": "string" },
+        "blast_radius": { "type": "integer", "minimum": 0 }
+      },
+      "required": ["severity", "scope"]
+    },
+    "repro_steps": { "type": "array", "items": { "type": "string" } },
+    "fix_suggestion": { "type": "string" },
+    "needs_human_review": { "type": "boolean" }
+  }
+}

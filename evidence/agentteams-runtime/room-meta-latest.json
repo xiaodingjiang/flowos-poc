@@ -1,0 +1,22 @@
+{
+  "content": {
+    "createdBy": "agentteams",
+    "leaderWorker": {
+      "userId": "@defect-flow-lead:matrix-local.agentteams.io:18080",
+      "workerName": "defect-flow-lead"
+    },
+    "lifecycle": "persistent",
+    "roomKind": "team_room",
+    "schemaVersion": 1,
+    "teamName": "defect-team"
+  },
+  "event_id": "$ydKu-v6jskz52FWldE486iUNxMmZvNFPr7Rno7LsfyQ",
+  "origin_server_ts": 1786505234181,
+  "room_id": "!zmxFLqLVpP8rjjKFJ0:matrix-local.agentteams.io:18080",
+  "sender": "@admin:matrix-local.agentteams.io:18080",
+  "state_key": "",
+  "type": "room.meta",
+  "unsigned": {
+    "age": 200462832
+  }
+}

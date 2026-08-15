@@ -1,0 +1,8 @@
+java.lang.NullPointerException
+    at com.example.order.PaymentService.updateOrderStatus(PaymentService.java:45)
+    at com.example.order.OrderController.payCallback(OrderController.java:88)
+    at com.example.order.PaymentGateway.onPaymentResult(PaymentGateway.java:120)
+    ... 42 more
+Caused by: java.lang.IllegalStateException: No enum constant com.example.order.PaymentStatus.from(String) for value: "PROCESSING"
+    at com.example.order.PaymentStatus.valueOf(PaymentStatus.java:30)
+    at com.example.order.PaymentService.updateOrderStatus(PaymentService.java:44)

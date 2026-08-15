@@ -1,0 +1,17 @@
+{
+  "verified_at": "2026-08-14",
+  "agentteams_version": "v1.2.2",
+  "permission_model": {
+    "human_level": "Human CRD permissionLevel 1~3：1=Admin equivalent / 2=Team-scoped / 3=Worker-only (inclusive)；+ accessibleTeams（L2 团队范围）+ accessibleWorkers（L3 指定 Worker）",
+    "worker_capability": "Worker CRD：spec.skills（内置技能白名单，禁 nacos:// 前缀）/ remoteSkills（nacos:// 远程注册表 + authType 枚举 sts-agentteams|nacos|none）/ mcpServers（name+url+transport http|sse）/ toolWhitelist（工具白名单）",
+    "cloud_credential": "accessEntries：service 枚举（object-storage|ai-gateway|ai-registry|schedulerx3）× permissions 枚举（read|write|list|delete）× scope blob（模板变量 ${self.name}/${self.kind}/${self.namespace}）",
+    "team_membership": "Team CRD workerMembers：exactly one team_leader 校验（x-kubernetes-validations）+ role 枚举 team_leader|worker"
+  },
+  "runtime_enforcement": {
+    "l2_team_scoped_effective": "approver（permissionLevel=2, accessibleTeams=[defect-team]）在 defect-team 房间真实审批（2026-08-12 闭环证据，27 条消息）",
+    "l3_worker_only_isolated": "2026-08-14 创建 scoped-reviewer（permissionLevel=3, accessibleWorkers=[quality-gate]）；defect-team 房间 room.meta humanMembers 仍仅 approver——L3 人类被隔离于团队房间之外",
+    "worker_membership_unique": "创建 audit-team 引用 defect-tracer 时 controller 拒绝：HTTP 400 'Worker defect-tracer is already a member of Team defect-team'——Worker 跨 Team 成员关系运行时强制唯一",
+    "room_join_policy": "Matrix 房间 join_rules=invite——房间级权限边界（仅邀请可加入）"
+  },
+  "conclusion": "细粒度权限 API【已核验+运行时验证】：三层权限模型（Human 级 / Worker 能力级 / 云凭证级）在 CRD schema 完整定义，Team/Worker 隔离在 controller 运行时强制执行——五要素待核验清单清零。"
+}

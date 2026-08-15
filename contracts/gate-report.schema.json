@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GateReport",
+  "description": "M4 quality-gate 产出的门禁报告，交人工（L2）审批留痕。",
+  "type": "object",
+  "required": [
+    "defect_id", "trace_id", "from_agent", "to_agent", "schema_valid",
+    "rule_results", "overall", "approved_by", "approval_ts"
+  ],
+  "properties": {
+    "defect_id": { "type": "string", "pattern": "^DF-\\d{4}$" },
+    "trace_id": { "type": "string" },
+    "from_agent": { "const": "quality-gate" },
+    "to_agent": { "const": "human-approver" },
+    "schema_valid": { "type": "boolean" },
+    "rule_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["rule", "pass"],
+        "properties": {
+          "rule": { "type": "string" },
+          "pass": { "type": "boolean" },
+          "detail": { "type": "string" }
+        }
+      },
+      "minItems": 1
+    },
+    "overall": { "enum": ["PASS", "FAIL", "NEEDS_REVIEW"] },
+    "approved_by": { "type": "string" },
+    "approval_ts": { "type": "string" }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FixProposal",
+  "description": "N15 fix-engineer 产出的修复提案，交接给 M4 quality-gate。",
+  "type": "object",
+  "required": [
+    "defect_id", "trace_id", "from_agent", "to_agent", "patch",
+    "tests_added", "risk_level", "rollback_plan", "compliance"
+  ],
+  "properties": {
+    "defect_id": { "type": "string", "pattern": "^DF-\\d{4}$" },
+    "trace_id": { "type": "string" },
+    "from_agent": { "const": "fix-engineer" },
+    "to_agent": { "const": "quality-gate" },
+    "patch": { "type": "string", "minLength": 5 },
+    "summary": { "type": "string" },
+    "tests_added": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "type"],
+        "properties": {
+          "name": { "type": "string" },
+          "type": { "enum": ["unit", "integration", "regression"] }
+        }
+      }
+    },
+    "risk_level": { "enum": ["LOW", "MEDIUM", "HIGH", "CRITICAL"] },
+    "rollback_plan": { "type": "string", "minLength": 5 },
+    "compliance": {
+      "type": "object",
+      "required": ["schema_checked", "no_hardcode_bypass"],
+      "properties": {
+        "schema_checked": { "type": "boolean" },
+        "no_hardcode_bypass": { "type": "boolean" },
+        "note": { "type": "string" }
+      }
+    }
+  }
+}

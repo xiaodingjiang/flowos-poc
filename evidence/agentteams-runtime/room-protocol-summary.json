@@ -1,0 +1,18 @@
+{
+  "room_id": "!zmxFLqLVpP8rjjKFJ0:matrix-local.agentteams.io:18080",
+  "message_count": 27,
+  "room_meta_events_scanned": 661,
+  "protocol_findings": {
+    "room_meta_custom_event": "AgentTeams 自定义 state 事件 room.meta：teamName/leaderWorker/humanMembers/roomKind(team_room)/lifecycle(persistent)/schemaVersion(1)/createdBy",
+    "message_type": "m.room.message + msgtype=m.text",
+    "format": "org.matrix.custom.html（AgentTeams 自定义 HTML 格式）+ formatted_body 富文本",
+    "mentions": "无结构化 m.mentions 字段——@提及为 body/formatted_body 内文本形式 @userID:matrix-local.agentteams.io:18080",
+    "event_fields": "event_id / origin_server_ts / room_id / sender / type / content{body,format,formatted_body,msgtype} / unsigned.age",
+    "sender_ids": [
+      "@admin:matrix-local.agentteams.io:18080",
+      "@defect-tracer:matrix-local.agentteams.io:18080",
+      "@fix-engineer:matrix-local.agentteams.io:18080",
+      "@quality-gate:matrix-local.agentteams.io:18080"
+    ]
+  }
+}

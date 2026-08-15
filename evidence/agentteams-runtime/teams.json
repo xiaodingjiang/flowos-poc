@@ -1,0 +1,40 @@
+{
+  "teams": [
+    {
+      "name": "defect-team",
+      "teamName": "defect-team",
+      "phase": "Active",
+      "description": "缺陷闭环团队（N14→N15→M4→L2）",
+      "leaderName": "defect-flow-lead",
+      "teamRoomID": "!zmxFLqLVpP8rjjKFJ0:matrix-local.agentteams.io:18080",
+      "leaderDMRoomID": "!AdvcKyOyrUJJterg0A:matrix-local.agentteams.io:18080",
+      "leaderReady": true,
+      "readyWorkers": 3,
+      "totalWorkers": 3,
+      "workerNames": [
+        "defect-tracer",
+        "fix-engineer",
+        "quality-gate"
+      ],
+      "workerMembers": [
+        {
+          "name": "defect-flow-lead",
+          "role": "team_leader"
+        },
+        {
+          "name": "defect-tracer",
+          "role": "worker"
+        },
+        {
+          "name": "fix-engineer",
+          "role": "worker"
+        },
+        {
+          "name": "quality-gate",
+          "role": "worker"
+        }
+      ]
+    }
+  ],
+  "total": 1
+}

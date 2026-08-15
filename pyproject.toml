@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentteams-poc"
+version = "0.1.0"
+description = "GOAI Agent Infra 赛道「软件研发全流程协同」方向 —— 可执行 AgentTeams 代码包（POC）"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "jsonschema>=4.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+# src/agentteams_poc 与顶层 contracts/ 都收进安装包：
+# pipeline.py 运行时 `from contracts.handoff import Handoff` 依赖 contracts 可导入。
+where = ["src", "."]
+include = ["agentteams_poc*", "contracts*"]
+
+[tool.setuptools.package-data]
+agentteams_poc = ["*.json"]
+contracts = ["*.json"]
+
+[project.scripts]
+agentteams-poc = "agentteams_poc.cli:main"

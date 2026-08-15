@@ -1,0 +1,20 @@
+# Team CRD — defect-team（缺陷闭环团队）
+# 已按 AgentTeams v1.2.2 真实 schema 核验并 apply 验证（apiVersion: agentteams.io/v1beta1）
+# workerMembers 引用独立 Worker CR（角色: team_leader | worker），先 apply Workers 再 apply 本 Team
+# 用法: agt apply -f manifests/10-team/defect-team.yaml
+apiVersion: agentteams.io/v1beta1
+kind: Team
+metadata:
+  name: defect-team
+spec:
+  description: 缺陷闭环团队（N14 定位 → N15 修复 → M4 门禁 → L2 审批）
+  workerMembers:
+    - name: defect-flow-lead
+      role: team_leader
+    - name: defect-tracer
+      role: worker
+    - name: fix-engineer
+      role: worker
+    - name: quality-gate
+      role: worker
+  peerMentions: true

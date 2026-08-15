@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+state/
+evidence/run-demo.jsonl
+evidence/run-demo.jsonl.lock

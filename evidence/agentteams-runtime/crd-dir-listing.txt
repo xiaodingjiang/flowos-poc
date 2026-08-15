@@ -1,0 +1,8 @@
+total 56
+drwxr-xr-x 2 root root  4096 Aug  8 03:41 .
+drwxr-xr-x 3 root root  4096 Aug  8 04:05 ..
+-rw-r--r-- 1 root root  2991 Aug  8 03:41 humans.agentteams.io.yaml
+-rw-r--r-- 1 root root  8888 Aug  8 03:41 managers.agentteams.io.yaml
+-rw-r--r-- 1 root root  8557 Aug  8 03:41 teams.agentteams.io.yaml
+-rw-r--r-- 1 root root 16846 Aug  8 03:41 workers.agentteams.io.yaml
+exit=1

@@ -1,0 +1,57 @@
+{
+  "workers": [
+    {
+      "name": "defect-flow-lead",
+      "phase": "Running",
+      "containerManaged": true,
+      "state": "Running",
+      "model": "deepseek-v4-flash",
+      "runtime": "copaw",
+      "containerState": "running",
+      "matrixUserID": "@defect-flow-lead:matrix-local.agentteams.io:18080",
+      "roomID": "!0eREUcY0SRARo6fWtc:matrix-local.agentteams.io:18080",
+      "team": "defect-team",
+      "role": "team_leader"
+    },
+    {
+      "name": "defect-tracer",
+      "phase": "Running",
+      "containerManaged": true,
+      "state": "Running",
+      "model": "deepseek-v4-flash",
+      "runtime": "copaw",
+      "containerState": "running",
+      "matrixUserID": "@defect-tracer:matrix-local.agentteams.io:18080",
+      "roomID": "!kJ6N4PRd0hJN44IyN8:matrix-local.agentteams.io:18080",
+      "team": "defect-team",
+      "role": "worker"
+    },
+    {
+      "name": "fix-engineer",
+      "phase": "Running",
+      "containerManaged": true,
+      "state": "Running",
+      "model": "deepseek-v4-flash",
+      "runtime": "copaw",
+      "containerState": "running",
+      "matrixUserID": "@fix-engineer:matrix-local.agentteams.io:18080",
+      "roomID": "!L80ROIJRJeRCWa4GxL:matrix-local.agentteams.io:18080",
+      "team": "defect-team",
+      "role": "worker"
+    },
+    {
+      "name": "quality-gate",
+      "phase": "Running",
+      "containerManaged": true,
+      "state": "Running",
+      "model": "deepseek-v4-flash",
+      "runtime": "copaw",
+      "containerState": "running",
+      "matrixUserID": "@quality-gate:matrix-local.agentteams.io:18080",
+      "roomID": "!BqPJ1dMCHXliDxmUoR:matrix-local.agentteams.io:18080",
+      "team": "defect-team",
+      "role": "worker"
+    }
+  ],
+  "total": 4
+}

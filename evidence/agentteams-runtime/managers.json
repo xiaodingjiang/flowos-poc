@@ -1,0 +1,16 @@
+{
+  "managers": [
+    {
+      "name": "default",
+      "phase": "Running",
+      "model": "deepseek-v4-flash",
+      "runtime": "copaw",
+      "image": "higress-registry.cn-hangzhou.cr.aliyuncs.com/agentteams/agentteams-manager-copaw:v1.2.2",
+      "matrixUserID": "@manager:matrix-local.agentteams.io:18080",
+      "roomID": "!YAm78a0nZkdOKtU392:matrix-local.agentteams.io:18080",
+      "version": "higress-registry.cn-hangzhou.cr.aliyuncs.com/agentteams/agentteams-manager-copaw:v1.2.2",
+      "welcomeSent": true
+    }
+  ],
+  "total": 1
+}

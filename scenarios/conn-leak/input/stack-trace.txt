@@ -1,0 +1,8 @@
+java.sql.SQLException: Connection pool exhausted, timeout waiting for connection
+  at com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:192)
+  at com.example.db.DailyReportDao.getYesterdayOrderCount(DailyReportDao.java:41)
+  at com.example.report.DailyReportService.buildReport(DailyReportService.java:28)
+  at com.example.web.ReportController.dailyOrders(ReportController.java:52)
+  at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+Caused by: java.sql.SQLException: Connection is not available, request timed out after 30000ms
+  at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:721)

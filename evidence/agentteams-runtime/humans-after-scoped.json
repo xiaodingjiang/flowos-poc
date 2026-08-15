@@ -1,0 +1,33 @@
+{
+  "humans": [
+    {
+      "name": "approver",
+      "phase": "Active",
+      "displayName": "L2 Approver",
+      "permissionLevel": 2,
+      "accessibleTeams": [
+        "defect-team"
+      ],
+      "matrixUserID": "@approver:matrix-local.agentteams.io:18080",
+      "initialPassword": "0adf171fc9369f6cd916ca986fb1d0d8",
+      "rooms": [
+        "!zmxFLqLVpP8rjjKFJ0:matrix-local.agentteams.io:18080"
+      ]
+    },
+    {
+      "name": "scoped-reviewer",
+      "phase": "Active",
+      "displayName": "Scoped Reviewer (L3)",
+      "permissionLevel": 3,
+      "accessibleWorkers": [
+        "quality-gate"
+      ],
+      "matrixUserID": "@scoped-reviewer:matrix-local.agentteams.io:18080",
+      "initialPassword": "264294b1bfcef22e6fdce41f63f7c6b5",
+      "rooms": [
+        "!BqPJ1dMCHXliDxmUoR:matrix-local.agentteams.io:18080"
+      ]
+    }
+  ],
+  "total": 2
+}

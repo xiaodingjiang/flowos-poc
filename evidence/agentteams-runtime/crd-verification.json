@@ -1,0 +1,14 @@
+{
+  "verified_at": "2026-08-14",
+  "agentteams_version": "v1.2.2",
+  "crd_directory": "/opt/agentteams/config/crd (agentteams-controller 容器内)",
+  "crds_found": [
+    "humans.agentteams.io",
+    "managers.agentteams.io",
+    "teams.agentteams.io",
+    "workers.agentteams.io"
+  ],
+  "workerflow_dag": "不存在——grep workerflow/workflow 于全部 CRD 无命中",
+  "conclusion": "任务拆解五要素的 DAG 原语在 v1.2.2 不存在；降级方案=事件驱动状态机（src/agentteams_poc/statemachine.py 已落地，真实 27 条消息回放验证 6 次合法迁移走完六态）",
+  "cli_verbs": "agt 仅 get humans/managers/teams/workers，无 workerflow 命令"
+}

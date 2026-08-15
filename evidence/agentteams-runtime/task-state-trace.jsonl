@@ -1,0 +1,27 @@
+{"ts": 1786505285011, "sender": "@admin:matrix-local.agentteams.io:18080", "event_id": null, "from": null, "target": "TASK_DISPATCHED", "accepted": true, "note": "transition-ok"}
+{"ts": 1786505297786, "sender": "@defect-tracer:matrix-local.agentteams.io:18080", "event_id": null, "from": "TASK_DISPATCHED", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786505919695, "sender": "@admin:matrix-local.agentteams.io:18080", "event_id": null, "from": "TASK_DISPATCHED", "target": "TASK_DISPATCHED", "accepted": false, "note": "rejected: expected TRACING, got TASK_DISPATCHED"}
+{"ts": 1786505924630, "sender": "@defect-tracer:matrix-local.agentteams.io:18080", "event_id": null, "from": "TASK_DISPATCHED", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506005399, "sender": "@defect-tracer:matrix-local.agentteams.io:18080", "event_id": null, "from": "TASK_DISPATCHED", "target": "TRACING", "accepted": true, "note": "transition-ok"}
+{"ts": 1786506073266, "sender": "@admin:matrix-local.agentteams.io:18080", "event_id": null, "from": "TRACING", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506075886, "sender": "@fix-engineer:matrix-local.agentteams.io:18080", "event_id": null, "from": "TRACING", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506077916, "sender": "@fix-engineer:matrix-local.agentteams.io:18080", "event_id": null, "from": "TRACING", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506080123, "sender": "@fix-engineer:matrix-local.agentteams.io:18080", "event_id": null, "from": "TRACING", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506092949, "sender": "@fix-engineer:matrix-local.agentteams.io:18080", "event_id": null, "from": "TRACING", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506146250, "sender": "@fix-engineer:matrix-local.agentteams.io:18080", "event_id": null, "from": "TRACING", "target": "FIX_PROPOSED", "accepted": true, "note": "transition-ok"}
+{"ts": 1786506158604, "sender": "@fix-engineer:matrix-local.agentteams.io:18080", "event_id": null, "from": "FIX_PROPOSED", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506169595, "sender": "@admin:matrix-local.agentteams.io:18080", "event_id": null, "from": "FIX_PROPOSED", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506395183, "sender": "@admin:matrix-local.agentteams.io:18080", "event_id": null, "from": "FIX_PROPOSED", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506398347, "sender": "@admin:matrix-local.agentteams.io:18080", "event_id": null, "from": "FIX_PROPOSED", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506398361, "sender": "@fix-engineer:matrix-local.agentteams.io:18080", "event_id": null, "from": "FIX_PROPOSED", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506490957, "sender": "@admin:matrix-local.agentteams.io:18080", "event_id": null, "from": "FIX_PROPOSED", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506556799, "sender": "@admin:matrix-local.agentteams.io:18080", "event_id": null, "from": "FIX_PROPOSED", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506572181, "sender": "@fix-engineer:matrix-local.agentteams.io:18080", "event_id": null, "from": "FIX_PROPOSED", "target": "FIX_PROPOSED", "accepted": false, "note": "rejected: expected GATE_PASSED, got FIX_PROPOSED"}
+{"ts": 1786506662600, "sender": "@admin:matrix-local.agentteams.io:18080", "event_id": null, "from": "FIX_PROPOSED", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506665572, "sender": "@quality-gate:matrix-local.agentteams.io:18080", "event_id": null, "from": "FIX_PROPOSED", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506668010, "sender": "@quality-gate:matrix-local.agentteams.io:18080", "event_id": null, "from": "FIX_PROPOSED", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506692496, "sender": "@quality-gate:matrix-local.agentteams.io:18080", "event_id": null, "from": "FIX_PROPOSED", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506702414, "sender": "@quality-gate:matrix-local.agentteams.io:18080", "event_id": null, "from": "FIX_PROPOSED", "target": "GATE_PASSED", "accepted": true, "note": "transition-ok"}
+{"ts": 1786506761631, "sender": "@admin:matrix-local.agentteams.io:18080", "event_id": null, "from": "GATE_PASSED", "target": "APPROVED", "accepted": true, "note": "transition-ok"}
+{"ts": 1786506768505, "sender": "@quality-gate:matrix-local.agentteams.io:18080", "event_id": null, "from": "APPROVED", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786506771108, "sender": "@quality-gate:matrix-local.agentteams.io:18080", "event_id": null, "from": "APPROVED", "target": "ARCHIVED", "accepted": true, "note": "transition-ok"}

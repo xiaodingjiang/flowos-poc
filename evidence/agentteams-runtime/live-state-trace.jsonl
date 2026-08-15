@@ -1,0 +1,14 @@
+{"ts": 1786707454996, "sender": "@admin", "event_id": null, "from": null, "target": "TASK_DISPATCHED", "accepted": true, "note": "transition-ok"}
+{"ts": 1786707671461, "sender": "@admin", "event_id": null, "from": "TASK_DISPATCHED", "target": "TASK_DISPATCHED", "accepted": false, "note": "rejected: expected TRACING, got TASK_DISPATCHED"}
+{"ts": 1786707680837, "sender": "@defect-tracer", "event_id": null, "from": "TASK_DISPATCHED", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786707693321, "sender": "@defect-tracer", "event_id": null, "from": "TASK_DISPATCHED", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786708144026, "sender": "@admin", "event_id": null, "from": "TASK_DISPATCHED", "target": "TASK_DISPATCHED", "accepted": false, "note": "rejected: expected TRACING, got TASK_DISPATCHED"}
+{"ts": 1786708184834, "sender": "@defect-tracer", "event_id": null, "from": "TASK_DISPATCHED", "target": "TRACING", "accepted": true, "note": "transition-ok"}
+{"ts": 1786708268800, "sender": "@admin", "event_id": null, "from": "TRACING", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786708308929, "sender": "@fix-engineer", "event_id": null, "from": "TRACING", "target": "FIX_PROPOSED", "accepted": true, "note": "transition-ok"}
+{"ts": 1786708384487, "sender": "@admin", "event_id": null, "from": "FIX_PROPOSED", "target": null, "accepted": false, "note": "irrelevant-event"}
+{"ts": 1786708405459, "sender": "@quality-gate", "event_id": null, "from": "FIX_PROPOSED", "target": "GATE_PASSED", "accepted": true, "note": "transition-ok"}
+{"ts": 1786708417678, "sender": "@quality-gate", "event_id": null, "from": "GATE_PASSED", "target": "GATE_PASSED", "accepted": false, "note": "rejected: expected APPROVED, got GATE_PASSED"}
+{"ts": 1786708498459, "sender": "@admin", "event_id": null, "from": "GATE_PASSED", "target": "APPROVED", "accepted": true, "note": "transition-ok"}
+{"ts": 1786708505629, "sender": "@quality-gate", "event_id": null, "from": "APPROVED", "target": "ARCHIVED", "accepted": true, "note": "transition-ok"}
+{"ts": 1786708512153, "sender": "@quality-gate", "event_id": null, "from": "ARCHIVED", "target": "ARCHIVED", "accepted": false, "note": "rejected: expected TERMINAL, got ARCHIVED"}

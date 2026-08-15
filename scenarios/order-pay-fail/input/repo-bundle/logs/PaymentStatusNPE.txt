@@ -1,0 +1,9 @@
+2026-08-09 14:02:11.317 WARN  [order-service] PaymentService.updateOrderStatus - 状态写入失败: 订单状态更新异常
+2026-08-09 14:02:11.318 ERROR [order-service] PaymentService.updateOrderStatus - 未捕获异常，流程中断 (DEF-8843)
+2026-08-09 14:02:11.318 ERROR [order-service] PaymentService.updateOrderStatus - 堆栈: java.lang.NullPointerException
+    at com.example.order.PaymentService.updateOrderStatus(PaymentService.java:45)
+    at com.example.order.OrderController.payCallback(OrderController.java:88)
+    Caused by: java.lang.IllegalStateException: No enum constant com.example.order.PaymentStatus.from(String) for value: "PROCESSING"
+    at com.example.order.PaymentStatus.valueOf(PaymentStatus.java:30)
+    at com.example.order.PaymentService.updateOrderStatus(PaymentService.java:44)
+2026-08-09 14:02:13.412 ERROR [billing-service] InvoiceService - 账单金额异常: 状态值 PROCESSING 不匹配枚举契约 (CT-2201)

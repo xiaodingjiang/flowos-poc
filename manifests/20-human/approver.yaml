@@ -1,0 +1,15 @@
+# Human CRD — approver（L2 人工审批）
+# 已按 AgentTeams v1.2.2 真实 schema 核验并 apply 验证（apiVersion: agentteams.io/v1beta1）
+# permissionLevel: 1=Admin 等价 / 2=团队范围 / 3=仅指定 Worker
+# 对应方案 D5 人机交互：高风险变更必须人审批；超时未审默认拒绝（fail-closed，deny-on-timeout）
+# 用法: agt apply -f manifests/20-human/approver.yaml
+apiVersion: agentteams.io/v1beta1
+kind: Human
+metadata:
+  name: approver
+spec:
+  displayName: L2 变更审批人
+  permissionLevel: 2
+  accessibleTeams:
+    - defect-team
+  note: 高风险缺陷变更审批（fail-closed 默认拒绝；审批动作写证据链）
